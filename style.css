@@ -1,0 +1,140 @@
+:root {
+    --blue-dark: #1a237e;
+    --blue-pastel: #bbdefb;
+    --blue-medium: #5c6bc0;
+    --text-light: #ffffff;
+    --text-dark: #333333;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text-dark);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo-img {
+    height: 50px;
+}
+
+.navbar {
+    background-color: var(--blue-dark);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background-color: var(--blue-pastel);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section h3 {
+    color: var(--blue-medium);
+}
+
+.produk-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.produk-card {
+    background-color: var(--blue-pastel);
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.produk-card:hover {
+    transform: scale(1.05);
+}
+
+.produk-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.about {
+    background-color: #f0f4ff;
+}
+
+.store-name {
+    margin: 10px 0;
+    color: var(--blue-medium);
+}
+
+.about-logo {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.about-desc {
+    max-width: 600px;
+    margin: 0 auto 10px auto;
+}
+
+.author {
+    font-style: italic;
+    color: var(--text-dark);
+}
+
+.kontak {
+    background-color: var(--blue-pastel);
+}
+
+footer {
+    background-color: var(--blue-dark);
+    color: var(--text-light);
+    text-align: center;
+    padding: 15px 0;
+}
+
+.cta-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: var(--blue-medium);
+    color: var(--text-light);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: var(--blue-dark);
+}
